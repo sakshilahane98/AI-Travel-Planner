@@ -6,3 +6,4 @@ folium
 streamlit-folium
 google-generativeai
 reportlab
+google-genai
